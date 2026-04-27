@@ -11,7 +11,7 @@ load_dotenv("gemini.env")
 
 # Initialize with stable v1
 client = genai.Client(
-    api_key="AIzaSyAe6dAI5ZboC09xC6mzm_SnoW1hdEomjME",
+    api_key="place key here",
     http_options={'api_version': 'v1'}
 )
 
